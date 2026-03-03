@@ -1,0 +1,4 @@
+:schedule:
+  sync_listings_job:
+  cron: '0 0 * * *'
+  class: SyncListingsJob
